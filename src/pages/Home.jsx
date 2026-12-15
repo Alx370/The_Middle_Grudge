@@ -1,4 +1,6 @@
 import middleLogo from '../assets/TheMiddleLogo.webp'
+import ricardoIdle from '../assets/Ricardo_Idle_Sprite.png'
+import ricardoEvade from '../assets/Ricardo_Evade_Sprite.png'
 import '../styles/Home.css'
 
 function Home() {
@@ -44,7 +46,11 @@ function Home() {
             <span className="card-rule" aria-hidden="true" />
           </figcaption>
         </figure>
-        <span className="display-caption">EVERYTHING FOR FAMILY.</span>
+        <div className="ricardo" role="img" aria-label="Ricardo of The Middle" tabIndex={0}>
+          <img className="ricardo-idle" src={ricardoIdle} alt="" />
+          <img className="ricardo-evade" src={ricardoEvade} alt="" />
+        </div>
+        <span className="display-caption">THE MIDDLE NEVER FORGET.</span>
       </div>
     </>
   )

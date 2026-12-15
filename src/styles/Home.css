@@ -19,7 +19,7 @@
 }
 
 .hero-description {
-  max-width: 350px;
+  max-width: min(35vw, 350px);
   margin: 0;
   color: var(--muted);
   font-family: Arial, sans-serif;
@@ -56,7 +56,7 @@
 
 .emblem-display {
   position: relative;
-  width: min(100%, 360px);
+  width: min(86%, 360px);
   margin: 0 auto;
 }
 
@@ -118,6 +118,8 @@
   position: relative;
   width: 200px;
   height: 200px;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   filter: drop-shadow(0 10px 8px #30003c50);
 }
@@ -165,6 +167,35 @@
   text-align: center;
 }
 
+.ricardo {
+  position: absolute;
+  z-index: 1;
+  right: 85%;
+  bottom: 12px;
+  width: min(19vw, 270px);
+  aspect-ratio: 3 / 4;
+  filter: drop-shadow(0 0 14px #ad39db59);
+}
+
+.ricardo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  pointer-events: none;
+}
+
+.ricardo-evade,
+.ricardo:is(:hover, :focus-visible, :active) .ricardo-idle {
+  opacity: 0;
+}
+
+.ricardo:is(:hover, :focus-visible, :active) .ricardo-evade {
+  opacity: 1;
+}
+
 @media (min-width: 1600px) {
   .hero {
     padding-block: 100px;
@@ -190,7 +221,7 @@
   }
 
   .card-name {
-    font-size: 37px;
+    font-size: min(4.5vw, 37px);
   }
 }
 
@@ -211,7 +242,13 @@
   }
 
   .emblem-display {
-    width: min(85%, 310px);
+    width: min(74%, 310px);
+    left: 10%;
+  }
+
+  .ricardo {
+    width: min(31vw, 190px);
+    bottom: 32px;
   }
 
   .member-card {
@@ -219,16 +256,17 @@
   }
 
   .emblem-frame {
-    height: 240px;
+    height: min(60vw, 240px);
   }
 
   .emblem-ring {
-    width: 215px;
-    height: 215px;
+    width: min(110%, 215px);
+    height: auto;
+    aspect-ratio: 1;
   }
 
   .card-name {
-    font-size: 40px;
+    font-size: min(9vw, 40px);
   }
 }
 
