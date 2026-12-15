@@ -27,6 +27,8 @@ function App() {
 
   return (
     <div className="app-shell">
+      <Soundtrack />
+
       <header className="site-header">
         <a className="brand" href="#/" aria-label="The Middle Grudge home">
           <img src={theBookOfVengeance} width="44" height="44" alt="" />
@@ -44,7 +46,6 @@ function App() {
           <span aria-hidden="true" />
           THE ARCHIVE IS TAKING SHAPE
         </span>
-        <Soundtrack />
       </footer>
     </div>
   )
